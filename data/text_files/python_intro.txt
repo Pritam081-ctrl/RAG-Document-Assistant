@@ -1,0 +1,14 @@
+Python Programming Introduction
+    ## Introduction to Python
+
+Python is a high-level, interpreted, general-purpose programming language known for its simple syntax and readability. It is widely used in web development, data science, artificial intelligence, machine learning, and automation.
+
+### Key Features of Python
+
+1. **Easy to Learn:** Python has simple and readable syntax, making it beginner-friendly.
+2. **Interpreted Language:** Python code is executed by an interpreter.
+3. **Object-Oriented:** Supports classes, objects, inheritance, and polymorphism.
+4. **Platform Independent:** Python programs can run on Windows, Linux, and macOS.
+5. **Large Library Support:** Provides numerous built-in modules and external libraries.
+6. **Open Source:** Python is freely available and supported by a large community.
+7. **Dynamically Typed:** Variables do not require explicit type declarations.

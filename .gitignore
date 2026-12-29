@@ -1,0 +1,25 @@
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv/
+
+# Environment files and API keys
+.env
+**/.env
+
+# Generated vector databases
+faiss_store/
+data/vector_store/
+
+# Private PDF documents
+data/pdf/*.pdf
+
+# VS Code settings
+.vscode/

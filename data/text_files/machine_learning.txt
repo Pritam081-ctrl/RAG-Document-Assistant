@@ -1,0 +1,3 @@
+Machine Learning Basics
+
+Machine Learning (ML) is a branch of Artificial Intelligence (AI) that enables computers to learn from existing data, identify patterns, and make predictions without being explicitly programmed. It uses algorithms to analyze datasets, extract important features, and build predictive models. In our project, Machine Learning plays a major role in detecting phishing domains by analyzing URL characteristics, identifying suspicious patterns, and comparing domain similarities with legitimate websites. The trained ML model classifies URLs as legitimate or potentially malicious and generates a risk prediction to help users identify and avoid phishing websites.
